@@ -1,0 +1,410 @@
+/* AR.wxss */
+.tab {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80rpx;
+  background-color: #fff;
+  position: relative;
+}
+
+.tab_item {
+  font-size: 30rpx;
+  font-weight: 500;
+}
+
+.view_qipao {
+  position: absolute;
+  top: 10rpx;
+  right: 100rpx;
+  background-color: red;
+  border-radius: 50%;
+  width: 30rpx;
+  height: 30rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text_qipao {
+  color: #fff;
+  font-size: 20rpx;
+}
+
+.content {
+  padding: 20rpx;
+}
+
+.content_item {
+  background-color: #fff;
+  border-radius: 10rpx;
+  padding: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+/* AR质检系统样式 */
+.ar-container {
+  padding: 20rpx;
+}
+
+.ar-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #5593ce;
+  text-align: center;
+  margin-bottom: 30rpx;
+}
+
+.ar-description {
+  font-size: 28rpx;
+  color: #666;
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.ar-features {
+  margin-top: 40rpx;
+  margin-bottom: 40rpx;
+}
+
+.feature-item {
+  background-color: #f8f8f8;
+  padding: 20rpx;
+  border-radius: 8rpx;
+  margin-bottom: 20rpx;
+}
+
+.feature-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.feature-desc {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.ar-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx;
+  background-color: #f0f9ff;
+  border-radius: 8rpx;
+}
+
+.status-title {
+  font-size: 28rpx;
+  color: #333;
+}
+
+.status-indicator {
+  font-size: 28rpx;
+  padding: 6rpx 20rpx;
+  border-radius: 30rpx;
+}
+
+.connected {
+  background-color: #58be6a;
+  color: white;
+}
+
+.disconnected {
+  background-color: #e74c3c;
+  color: white;
+}
+
+/* 历史记录样式 */
+.ar-history {
+  padding: 20rpx;
+}
+
+.history-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30rpx;
+}
+
+.history-list {
+  margin-top: 20rpx;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.history-date {
+  font-size: 26rpx;
+  color: #999;
+  width: 180rpx;
+}
+
+.history-content {
+  flex: 1;
+  font-size: 28rpx;
+  color: #333;
+  padding: 0 20rpx;
+}
+
+.history-status {
+  font-size: 26rpx;
+  padding: 4rpx 16rpx;
+  border-radius: 20rpx;
+}
+
+.normal {
+  background-color: #58be6a;
+  color: white;
+}
+
+.warning {
+  background-color: #f39c12;
+  color: white;
+}
+
+/* 在现有样式的基础上添加以下样式 */
+
+/* 窑炉卡片样式 */
+.van-card {
+  position: relative;
+  padding-bottom: 20rpx !important;
+  margin-bottom: 20rpx;
+}
+
+/* 添加底部横线 */
+.van-card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: rgb(224, 220, 220);
+}
+
+.van-card__bottom {
+  display: none !important;
+}
+
+/* 行通用样式 */
+.row {
+  display: flex;
+  padding: 8rpx 0;
+  font-size: 28rpx;
+}
+
+/* 第一行样式 */
+.line1 {
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1rpx solid rgb(240, 240, 240);
+  padding-bottom: 12rpx;
+}
+
+.alarm-title {
+  font-weight: bold;
+  color: #333;
+  font-size: 33rpx;
+}
+
+.status-tag {
+  padding: 10rpx 20rpx;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+}
+
+.error {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.line2 {
+  justify-content: flex-start !important; 
+  gap: 20rpx; 
+}
+
+.half {
+  width: auto !important;
+  flex: 1; /* 等分容器 */
+}
+
+.left-align {
+  text-align: left !important;
+}
+
+/* 时间行样式 */
+.line3, .line4 {
+  color: rgb(133, 132, 132);
+  font-size: 28rpx;
+}
+
+/* 添加窑炉按钮 */
+.add-device {
+  margin-top: 30rpx;
+  display: flex;
+  justify-content: center;
+}
+
+.add-btn {
+  background-color: #5593ce;
+  color: white;
+  font-size: 30rpx;
+  padding: 15rpx 40rpx;
+  border-radius: 10rpx;
+}
+
+/* AR质检标题 */
+.ar-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #5593ce;
+  text-align: center;
+  margin-bottom: 30rpx;
+}
+
+.condition-card{
+  margin-bottom: 30px;
+}
+
+/* 实时监测界面样式 */
+.monitor-container {
+  padding: 20rpx;
+}
+
+.monitor-title {
+  font-size: 34rpx;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20rpx;
+}
+
+.result-image {
+  width: 100%;
+  height: 400rpx;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30rpx;
+  border-radius: 10rpx;
+  overflow: hidden;
+}
+
+.result-image image {
+  width: 100%;
+  height: 100%;
+}
+
+.analysis-data {
+  background-color: #f9f9f9;
+  padding: 20rpx;
+  border-radius: 10rpx;
+}
+
+.device-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+  padding-bottom: 15rpx;
+  border-bottom: 1rpx solid #eee;
+}
+
+.device-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.device-status {
+  font-size: 28rpx;
+  padding: 6rpx 20rpx;
+  border-radius: 30rpx;
+}
+
+.data-row {
+  display: flex;
+  margin-bottom: 15rpx;
+}
+
+.data-label {
+  font-size: 28rpx;
+  color: #666;
+  width: 200rpx;
+}
+
+.data-value {
+  font-size: 28rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin: 30rpx 0;
+}
+
+.action-btn {
+  font-size: 28rpx;
+  padding: 10rpx 30rpx;
+  border-radius: 8rpx;
+  color: white;
+}
+
+.record {
+  background-color: #3498db;
+}
+
+.adjust {
+  background-color: #f39c12;
+}
+
+.gauge-container {
+  display: flex;
+  justify-content: center;
+  margin: 30rpx 0;
+}
+
+.gauge {
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: 50%;
+  background: linear-gradient(to right, #f5365c, #f5cd3d, #2dce89);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.gauge::before {
+  content: '';
+  position: absolute;
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: 50%;
+  background-color: white;
+}
+
+.gauge-value {
+  position: relative;
+  z-index: 1;
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #2dce89;
+}
+
+.radar-chart {
+  height: 400rpx;
+  margin-top: 30rpx;
+  background-color: #f5f5f5;
+  border-radius: 10rpx;
+}

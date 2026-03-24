@@ -1,0 +1,231 @@
+/* wxss部分 */
+.table-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.table-header {
+  text-align: center;
+  padding: 10px 0;
+  font-weight: bold;
+  background-color: #f2f2f2;
+}
+
+.table-body {
+  width: 100%;
+}
+
+.table-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-cell {
+  flex: 1;
+  font-size: small;
+  text-align: center;
+  padding: 0 10px;
+}
+
+
+
+.van-card {
+  position: relative;
+  padding-bottom: 20rpx !important;
+}
+
+/* 添加底部横线 */
+.van-card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: rgb(224, 220, 220);
+}
+
+.van-card__bottom {
+  display: none !important;
+}
+
+/* 行通用样式 */
+.row {
+  display: flex;
+  padding: 8rpx 0;
+  font-size: 28rpx;
+}
+
+/* 第一行样式 */
+.line1 {
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1rpx solid rgb(240, 240, 240);
+  padding-bottom: 12rpx;
+  
+}
+.alarm-title {
+  font-weight: bold;
+  color: rgb(233, 41, 41);
+  font-size: 33rpx;
+}
+.status-tag {
+  background: #58be6a;
+  color: white;
+  padding: 10rpx 20rpx;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+}
+
+.line2 {
+  justify-content: flex-start !important; 
+  gap: 20rpx; 
+}
+
+.half {
+  width: auto !important;
+  flex: 1; /* 等分容器 */
+}
+
+.left-align {
+  text-align: left !important;
+}
+/* 时间行样式 */
+.line3, .line4 {
+  color: rgb(133, 132, 132);
+  font-size: 28rpx;
+}
+
+.tab {
+  display: flex;
+  justify-content: space-around;
+  height: 100rpx;
+  align-items: center;
+  align-content: center;
+  font: 25rpx "microsoft yahei";
+  /* font:bolder ; */
+  background-color: white;
+  margin-top: 1px;
+}
+.charts{
+  margin-bottom: 10rpx;
+  padding-bottom: 0rpx;
+  width: 100%;
+  height: 520rpx;
+}
+ec-canvas{
+  width: 100%;
+  height: 100%;
+}
+
+/* 内容 */
+.content {
+  background-color: white;
+  margin-top: 1rpx;
+  min-height: 100vh;
+}
+.tab_item{
+  font: 39rpx "microsoft yahei";
+}
+
+.content_item {
+  /* text-align: center; */
+  /* margin-top: 20rpx; */
+  font: 40rpx "microsoft yahei";
+  height: 100%;
+  /* background-color: aqua; */
+}
+.van-card__header{
+  height: 0;
+}
+.smoke {
+  width: 100%;
+  margin-top: 35rpx;
+  margin-bottom: 15rpx;
+}
+
+.smoke image {
+  width: 80%;
+  margin-left: 70rpx;
+  margin-bottom: 10rpx;
+  border: 1px solid rgb(133, 128, 128);
+  padding: 12rpx;      
+}
+
+.smoke2 {
+  width: 100%;
+  /* background-color: aqua; */
+  display: flex;
+}
+
+.smoke2 image {
+  width: 200px;
+  margin-top: 20rpx;
+  margin-left: 10rpx;
+  margin-bottom: 20rpx;
+}
+
+.smoke3 image {
+  width: 100%;
+  margin-top: 20rpx;
+}
+
+.analysis {
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20rpx;
+  background-color: #ffffff;
+  /* border-radius: 50rpx; */
+}
+
+.analysis image {
+  width: 90%;
+  margin-left: 30rpx;
+  /* border-radius: 50rpx; */
+  margin-top: 5rpx;
+}
+
+.analysis-text {
+  width: 100%;
+  font: 30rpx "microsoft yahei";
+  margin-top: 50rpx;
+}
+
+.police {
+  display: flex;
+  justify-content: center;
+}
+
+.police image {
+  width: 90%;
+  margin-top: 20px;
+}
+
+.view_qipao {
+  width: 30rpx;
+  height: 30rpx;
+  margin-top: -50rpx;
+  margin-left: 365px;
+  background-color: red;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+}
+
+.text_qipao {
+  color: white;
+  font-size: 25rpx;
+}
+
+.introduce {
+  font-size: 30rpx;
+  color: brown;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

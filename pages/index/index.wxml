@@ -1,0 +1,100 @@
+<!--index.wxml-->
+<view class="index-container">
+  <view class="header">
+    <van-cell custom-class="cell">
+      <van-icon name="apps-o" color="#fff" size="27px" slot="icon" bindtap='goToclassify' />
+      <van-search value="{{ value }}" shape="round" placeholder="请输入商品" background="#5593ce" use-action-slot>
+        <view slot="action" bind:tap="onClick" style="color:#fff;padding:0 30rpx">搜索</view>
+      </van-search>
+    </van-cell>
+
+    <!-- 轮播图 -->
+    <swiper indicorDots="{{ swiperOptions.indicatorDots }}" indicorDots="{{ swiperOptions.autoplay }}" indicorDots="{{ swiperOptions.interval }}" indicorDots="{{ swiperOptions.duration }}"></swiper>
+  </view>
+  <!-- 宫格 -->
+  <view class="nav">
+    <van-grid column-num="3">
+      <van-grid-item icon-color="#5593ce" icon="fire" text="天然气烧嘴" />
+      <van-grid-item icon-color="#5593ce" icon="diamond" text="窑炉烧嘴" />
+      <van-grid-item icon-color="#5593ce" icon="gem" text="液化气烧嘴" />
+      <van-grid-item icon-color="#5593ce" icon="setting" text="烧嘴配件" />
+      <van-grid-item icon-color="#5593ce" icon="wap-nav" text="数字化服务" bindtap='goToservice' />
+      <van-grid-item icon-color="#5593ce" icon="more" text="AR质检" bindtap='goToAR' />
+    </van-grid>
+  </view>
+  <!-- 广告位 -->
+  <view class="advertis">
+    <view class="item">
+      <image src="/image/榜单.png" style="height: 44rpx;width: 44rpx;margin-right: 10rpx;" />
+      <view class="title">
+        <view>热门</view>
+        <view>榜单</view>
+      </view>
+      <view class="it image">
+        <view class="image-row">
+          <image src="/image/product4.jpg" class="img" mode="heightFix" />
+          <image src="/image/product5.jpg" class="img" mode="heightFix" />
+        </view>
+      </view>
+
+
+    </view>
+    <view class="item">
+      <view class="title">
+        <view>最多人</view>
+        <view><text decode='{{true}}'>&nbsp;</text>点击</view>
+      </view>
+      <view class="it image">
+        <view class="image-row">
+          <image src="/image/product6.jpg" class="img" mode="heightFix" />
+          <image src="/image/product7.jpg" class="img" mode="heightFix" />
+        </view>
+      </view>
+
+
+    </view>
+  </view>
+
+
+  <!-- <view class="container">
+    <view class="part1">
+      <view class="advertising">
+        <view class="part1-text">广告位</view>
+        <image src="{{baseUrl}}/logo2.jpg" mode="widthFix" />
+      </view>
+      <view class="list">
+        <view class="part1-text">热销榜单</view>
+        <view class="little">
+          <view class="lit">
+            <image src="http://www.fsnjt.com/pic/small/22_0.jpg" mode="widthFix" />
+          </view>
+          <view class="lit">
+            <image src="http://www.fsnjt.com/pic/small/15_0.jpg" mode="widthFix" />
+          </view>
+        </view>
+        <view class="little">
+          <view class="lit">
+            <image src="{{baseUrl}}/product5.jpg" mode="" />
+          </view>
+          <view class="lit">
+            <image src="{{baseUrl}}/product4.jpg" mode="" />
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="part2">
+      <view class="most">
+        <view class="part1-text">最多人点击</view>
+        <image src="{{baseUrl}}/东鹏集团.jpg" mode="widthFix" />
+      </view>
+      <view class="company">
+        <view class="part1-text">老牌公司</view>
+        <view class="little2">
+          <image src="{{baseUrl}}/公司.png" mode="" />
+        </view>
+      </view>
+    </view>
+
+  </view> -->
+  <goods-list></goods-list>
+</view>

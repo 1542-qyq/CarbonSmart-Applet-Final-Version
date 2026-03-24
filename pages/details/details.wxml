@@ -1,0 +1,23 @@
+<view class="details">
+  <view class="image-container">
+  <image class="topimage" src="{{goodsDetail.image}}" mode="heightFix" />
+  </view>
+  <view class="content">
+    <view class="price">
+      ￥<text>{{goodsDetail.price}}</text>.00
+    </view>
+    <view class="title">
+      <text>{{goodsDetail.description}}</text>
+    </view>
+  </view>
+  <view class="cart">
+    <van-goods-action>
+      <van-goods-action-icon icon="like-o" text="收藏" bind:click="OnClickCollect"/>
+      <van-goods-action-icon icon="chat-o" text="客服" bind:click="onClickService"/>
+      <van-goods-action-button text="加入购物车" type="warning" bind:click="onClickAdd"/>
+      <van-goods-action-button text="立即购买"  bind:click="onClickBuy"/>
+    </van-goods-action>
+  </view>
+  <van-toast id="van-toast" />
+
+</view>

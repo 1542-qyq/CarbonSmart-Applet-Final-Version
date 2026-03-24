@@ -1,0 +1,4 @@
+<!--packageC/pages/list.wxml-->
+<view class="head flex-row">
+  <view class="head-title">我的报表</view>
+</view>

@@ -1,0 +1,169 @@
+page{
+  background: #5593ce;
+}
+.head{
+  height: 90rpx;
+  font-size: 30rpx;
+  color: #333;
+  background-color: #5593ce;
+  padding-left: 30rpx;
+  font-weight: bold;
+  padding-bottom: 10rpx;
+  box-sizing: border-box;
+}
+.head-title{
+  position: relative;
+  height: 100%;
+}
+.head-title::after{
+  content: '';
+  width: 30rpx;
+  height: 30rpx;
+  position: absolute;
+  left: calc(7% - 15rpx);
+  bottom: 6rpx;
+  border-top: 6rpx solid #333333;
+  border-right: 6rpx solid #333333;
+  border-top-right-radius:  100%;
+  transform: rotate(-225deg);
+}
+.container{
+  width: 100%;
+  height: 100vh;
+  background: #ffffff;
+  overflow: hidden;
+  border-radius: 30rpx 30rpx 0 0;
+}
+.container-head{
+  width: 100%;
+  height: 110rpx;
+  box-sizing: border-box;
+  padding: 10rpx 20rpx;
+}
+.container-head-sc{
+  height: 50rpx;
+  border-radius: 25rpx;
+  margin-top: 20rpx;
+  background: #eeece4;
+  color: #333333;
+  overflow: hidden;
+  /* 不换行 */
+  white-space: nowrap;
+}
+.container-head-sc .item{
+  padding: 0 25rpx;
+  min-width: 95rpx;
+  text-align: center;
+  line-height: 50rpx;
+  height: 50rpx;
+  display: inline-block;
+  /* 防止高度塌陷 */
+  vertical-align: top;
+  font-size: 26rpx;
+}
+/* 添加菜单激活样式 */
+.container-head-sc .item.active{
+  color: #fff;
+  font-weight: bold;
+  background: #5593ce;
+  border-radius: 25prx;
+}
+.container-swiper{
+  /* swiper不设置高度的话默认使150px */
+  height: calc(100% - 110rpx);
+  background-color: #f1f1f1;
+}
+.container-swiper-sc{
+  height: 100%;
+}
+.container-swiper-sc .items{
+  padding: 0 2%;
+  width: 100%;
+}
+.container-swiper-sc .items image{
+  width: 30vw;
+  height: 30vw;
+  margin-bottom: 10rpx;
+  margin-right: 2.8%;
+  flex-shrink: 0; 
+}
+.van{
+  margin-top: 8px;
+  border-radius: 55rpx;
+}
+.van-value{
+  color: red;
+  margin-top: 10rpx;
+  /* font-size: large; */
+}
+.van-item{
+  height: 140px;
+  background-color: #ffffff;
+}
+.van image{
+  width: 200rpx;
+  height: 220rpx;
+  margin-left: 20rpx;
+}
+.button-text1{
+  width: 150rpx;
+  height: 65rpx;
+  display: block;
+  font-size: 2vh;
+  border-radius: 55rpx;
+  margin-top: -65rpx;
+  left: -30px;
+  background-color:transparent;
+  border:2px solid #D3D3D3 ;
+  flex: 1;
+  /* font-size:large; */
+  padding-left: 14rpx;
+  padding-top: -7rpx;
+  /* color: #5593ce; */
+}
+.button-text1::after{
+  border: none;
+}
+.button-text2{
+  width: 170rpx;
+  height: 65rpx;
+  display: block;
+  font-size: 2vh;
+  border-radius: 55rpx;
+  margin-top: -65rpx;
+  left: 59px;
+  background-color:transparent;
+  border:2px solid #D3D3D3;
+  flex: 1;
+  /* font-size:large; */
+  padding-left: 16rpx;
+  padding-top: -7rpx;
+  /* color: #5593ce; */
+}
+.button-text2::after{
+  border: none;
+}
+.button-text3{
+  width: 175rpx;
+  height: 65rpx;
+  display: block;
+  font-size: 2vh;
+  border-radius: 55rpx;
+  margin-top: -65rpx;
+  left: 155px;
+  background-color:transparent;
+  border:2px solid #5593ce ;
+  flex: 1;
+  padding-left: 14rpx;
+  padding-top: -20rpx;
+  color: #5593ce;
+}
+.button-text3::after{
+  border: none;
+}
+.van text{
+  position: absolute;
+  font-size: 40rpx;
+  left: 310px;
+
+}

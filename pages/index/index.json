@@ -1,0 +1,13 @@
+{
+  "usingComponents": {
+    "van-search": "@vant/weapp/search/index",
+    "swiper": "../../components/swiper/swiper",
+    "goods-list": "../../components/goods-list/goods-list",
+    "van-grid": "@vant/weapp/grid/index",
+    "van-grid-item": "@vant/weapp/grid-item/index",
+    "van-icon": "@vant/weapp/icon/index",
+    "van-cell": "@vant/weapp/cell/index",
+    "van-card": "@vant/weapp/card/index",
+    "van-cell-group": "@vant/weapp/cell-group/index"
+  }
+}

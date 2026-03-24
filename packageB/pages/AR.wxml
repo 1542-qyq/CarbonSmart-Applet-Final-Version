@@ -1,0 +1,136 @@
+<view class="tab">
+  <view class="tab_item" wx:key="index" wx:for="{{tab}}" bindtap="changetab" data-index="{{index}}" style="color: {{item.isclick==true?'#5593ce':'black'}};">
+    {{item.name}}
+  </view>
+</view>
+<view class="content">
+  <!-- AR质检主页面 -->
+  <view class="content_item" wx:if="{{active==0}}">
+    <view class="ar-title">窑炉设备状态</view>
+    
+    <!-- 102号窑炉卡片 - 异常状态 -->
+    <view slot="footer" class="condition-card">
+      <view class="row line1">
+        <text class="alarm-title">102号窑炉</text>
+        <view class="status-tag error" bindtap="goToMonitor" data-id="102">异常</view>
+      </view>
+      <view class="row line2">
+        <view class="half left-align">
+          <text>设定温度：</text>
+          <text style="color: rgb(233, 41, 41);">850度</text>
+        </view>
+        <view class="half left-align">
+          <text>最低温度：864度</text>
+        </view>
+      </view>
+      <view class="row line3">
+        <text>警报开始时间：2025-2-25 16:50</text>
+      </view>
+      <view class="row line4">
+        <text>警报结束时间：2025-2-25 16:55</text>
+      </view>
+    </view>
+    
+    <!-- 101号窑炉卡片 - 正常状态 -->
+    <!-- <van-card> -->
+    <view slot="footer">
+      <view class="row line1">
+        <text class="alarm-title">101号窑炉</text>
+        <view class="status-tag normal" bindtap="goToMonitor" data-id="101">正常</view>
+      </view>
+      <view class="row line2">
+        <view class="half left-align">
+          <text>设定温度：</text>
+          <text style="color: rgb(233, 41, 41);">850度</text>
+        </view>
+        <view class="half left-align">
+          <text>最低温度：860度</text>
+        </view>
+      </view>
+      <view class="row line3">
+        <text>上次警报开始时间：2025-2-24 13:20</text>
+      </view>
+      <view class="row line4">
+        <text>上次警报结束时间：2025-2-24 13:23</text>
+      </view>
+    </view>
+    <!-- </van-card> -->
+    <view class="add-device">
+      <button class="add-btn" bindtap="scanQRCode">增加窑炉</button>
+    </view>
+  </view>
+  
+  
+  <!-- 实时监测界面 -->
+  <view class="content_item" wx:if="{{active==2}}">
+    <view class="monitor-container">
+      <view class="monitor-title">检测结果</view>
+      
+      <!-- 检测结果图片 -->
+      <view>
+        <image src="{{currentDevice.image}}" mode="aspectFit"></image>
+      </view>
+      
+      <!-- 分析数据 -->
+      <view class="analysis-data">
+        <view class="device-info">
+          <text class="device-name">{{currentDevice.id}}号窑炉</text>
+          <text class="device-status {{currentDevice.status === '正常' ? 'normal' : 'error'}}">{{currentDevice.status}}</text>
+        </view>
+        
+        <view class="data-row">
+          <text class="data-label">检测出温度异常：</text>
+          <text class="data-value">产品区域温度不均</text>
+        </view>
+        
+        <view class="data-row">
+          <text class="data-label">建议操作：</text>
+          <text class="data-value">调整燃烧器参数</text>
+        </view>
+        
+        <!-- 操作按钮 -->
+        <view class="action-buttons">
+          <button class="action-btn record">数据记录</button>
+          <button class="action-btn adjust">参数调整</button>
+        </view>
+        
+        <!-- 仪表盘 -->
+        <view class="gauge-container">
+          <view class="gauge">
+            <!-- 这里可以放置仪表盘图像或组件 -->
+            <view class="gauge-value">90</view>
+          </view>
+        </view>
+        
+        <!-- 雷达图 -->
+        <view class="radar-chart">
+          <!-- 这里可以放置雷达图组件 -->
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
+<view class="content">
+  <view class="content_item" wx:if="{{active==1}}">
+    <view class="ar-history">
+      <view class="history-title">历史检测记录</view>
+      <view class="history-list">
+        <view class="history-item">
+          <view class="history-date">2023-10-15</view>
+          <view class="history-content">窑炉1号设备例行检查</view>
+          <view class="history-status normal">正常</view>
+        </view>
+        <view class="history-item">
+          <view class="history-date">2023-10-10</view>
+          <view class="history-content">烧嘴设备维护检查</view>
+          <view class="history-status warning">需维护</view>
+        </view>
+        <view class="history-item">
+          <view class="history-date">2023-10-05</view>
+          <view class="history-content">生产线全面检查</view>
+          <view class="history-status normal">正常</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

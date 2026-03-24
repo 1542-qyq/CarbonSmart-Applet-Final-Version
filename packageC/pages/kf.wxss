@@ -1,0 +1,157 @@
+@font-face {
+  font-family: 'my-icon';
+  src: url('./my-icon.ttf') format('truetype');
+}
+
+.my-icon {
+  font-family: 'my-icon';
+}
+
+.my-icon-extra::before {
+  content: '\e626';
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex-grow: 1;
+  height: 100vh;
+  flex-basis: 0;
+  background-color: #f1f1f1;
+}
+
+.mobilephone {
+  width: 24px;
+  height: 24px;
+  background-image: url('/image/语音.png');
+  background-size: cover;
+  background-position: center;
+  margin-right: 8px;
+}
+
+#top-header {
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+#main-content {
+  background-color: #fff;
+  color: #333;
+  flex: 1;
+  overflow-y: scroll;
+  position: relative;
+}
+
+#bottom-footer {
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+
+.chat-body {
+  display: flex;
+  flex-direction: column;
+  padding-top: 23rpx;
+}
+
+.chat-body .self {
+  justify-content: flex-end;
+}
+
+.chat-body .item {
+  display: flex;
+  padding: 23rpx 30rpx;
+}
+
+.chat-body .item .content {
+  position: relative;
+  max-width: 486rpx;
+  border-radius: 8rpx;
+  white-space: normal;
+  word-break: break-all;
+  padding: 20rpx 20rpx;
+  margin: 0 24rpx;
+  border-radius: 5px;
+  font-size: 32rpx;
+  font-family: PingFang SC;
+  font-weight: 500;
+  color: #333333;
+  line-height: 42rpx;
+  overflow: inherit;
+}
+
+.chat-body .item .right-time {
+  background-color: none;
+  padding: 0 10rpx;
+  font-size: 12px;
+  color: #646566;
+  float: right;
+  text-align: right;
+}
+
+.chat-body .item .right {
+  background-color: #C2DCFF;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.chat-body .item .right::after {
+  position: absolute;
+  display: inline-block;
+  content: '';
+  width: 0;
+  height: 0;
+  left: 100%;
+  top: 10px;
+  border: 12rpx solid transparent;
+  border-left: 12rpx solid #C2DCFF;
+}
+
+.chat-body .item .left-time {
+  background-color: none;
+  padding: 0 10rpx;
+  font-size: 12px;
+  color: #646566
+}
+
+.van-field__left-icon {
+  margin-right: 10px;
+  /* 设置图标与输入框之间的间距 */
+  color: #5593ce;
+  /* 设置图标的颜色 */
+}
+
+.chat-body .item .left {
+  background-color: #F7F8FA;
+  width: auto;
+}
+
+.chat-body .item .left::after {
+  position: absolute;
+  display: inline-block;
+  content: '';
+  width: 0;
+  height: 0;
+  top: 10px;
+  right: 100%;
+  border: 12rpx solid transparent;
+  border-right: 12rpx solid #F7F8FA;
+}
+
+
+.chat-body .item .avatar {
+  display: flex;
+  justify-content: center;
+  width: 78rpx;
+  height: 78rpx;
+  background: #4F7DF5;
+  border-radius: 8rpx;
+  overflow: hidden;
+  flex: 0 0 78rpx;
+  margin-top: 10rpx;
+}
+
+.chat-body .item .avatar image {
+  align-self: center;
+}

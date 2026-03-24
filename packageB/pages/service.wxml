@@ -1,0 +1,130 @@
+<view class="tab">
+  <view class="tab_item" wx:key="index" wx:for="{{tab}}" bindtap="changetab" data-index="{{index}}" style="color: {{item.isclick==true?'#5593ce':'black'}};">
+    {{item.name}}
+  </view>
+  <view class="view_qipao">
+    <text class="text_qipao">1</text>
+  </view>
+</view>
+<view class="content">
+  <view class="content_item" wx:if="{{active==0}}">
+    <view class="charts" style="padding-top: 70rpx;">
+      <ec-canvas id="chart-dom-bar" canvas-id="chart-bar1" ec="{{ ec }}"></ec-canvas>
+    </view>
+    <view class="charts" style="padding-top: 70rpx;">
+      <ec-canvas id="chart-dom-bar2" canvas-id="chart-bar2" ec="{{ ec2 }}"></ec-canvas>
+    </view>
+
+  </view>
+  <view class="content_item" wx:if="{{active==1}}">
+    <view class="charts" style="padding-top: 50rpx; ">
+      <ec-canvas id="analysis-dom-bar1" canvas-id="analysis-bar1" ec="{{ aec }}"></ec-canvas>
+    </view>
+    <view class="charts">
+      <ec-canvas id="analysis-dom-bar2" canvas-id="analysis-bar2" ec="{{ aec2 }}"></ec-canvas>
+    </view>
+    <view class="analysis">
+      <view class="table-container">
+        <view class="table-header">
+          <text>换枪前后能耗变化</text>
+        </view>
+        <view class="table-body">
+          <view class="table-row ">
+            <view class="table-cell"></view>
+            <view class="table-cell">前段气耗</view>
+            <view class="table-cell">中段气耗</view>
+            <view class="table-cell">后段气耗</view>
+          </view>
+          <view class="table-row">
+            <view class="table-cell">6日总气耗</view>
+            <view class="table-cell">-47361立方</view>
+            <view class="table-cell">-4567立方</view>
+            <view class="table-cell">+64403立方</view>
+          </view>
+          <view class="table-row">
+            <view class="table-cell">6日日平均气耗</view>
+            <view class="table-cell">-7893.5立方</view>
+            <view class="table-cell">-761立方</view>
+            <view class="table-cell">+10734立方</view>
+          </view>
+          <view class="table-row">
+            <view class="table-cell">总计跟换前段煤气总成280支DW-S型煤气喷枪后</view>
+          </view>
+          <view class="table-row">
+            <view class="table-cell">每天下降了7893.5立方煤气约3%的用气量 </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="analysis-text">
+        <text decode='{{true}}'>
+          &nbsp;&nbsp;&nbsp;&nbsp;通过对窑炉曲线的上述分析可以看出，在相同烧成温度条件下，各组燃烧器的实际输出能量存在较大偏差，这将导致以下现象：
+          &nbsp;&nbsp;&nbsp;&nbsp;1：部分空气过剩系数过大，导致能耗无法优化。
+          &nbsp;&nbsp;&nbsp;&nbsp;2：窑炉调节只能依赖现场人员经验，产品更换后重置烧成曲线的速度缓慢。
+          &nbsp;&nbsp;&nbsp;&nbsp;3：热电偶更换或意外位置变动引起的烧成曲线变化会影响产品品质，且无法及时准确修正。
+          &nbsp;&nbsp;&nbsp;&nbsp;新系统优势
+          &nbsp;&nbsp;&nbsp;&nbsp;1:数据采集、分析与存储功能
+          &nbsp;&nbsp;&nbsp;&nbsp;2:后续在线监测能力
+          &nbsp;&nbsp;&nbsp;&nbsp;3:为一线窑炉管理提供可视化数据指导
+          &nbsp;&nbsp;&nbsp;&nbsp;4:便于能耗管理和产品烧成曲线管理
+          &nbsp;&nbsp;&nbsp;&nbsp;5:显著降低产品转换生产过程中的波动性
+        </text>
+      </view>
+
+
+    </view>
+  </view>
+  <view class="content_item" wx:if="{{active==2}}">
+    <view class="charts" style="padding-top: 0rpx;">
+      <ec-canvas id="chart-dom-bar" canvas-id="chart-bar3" ec="{{ yc }}"></ec-canvas>
+    </view>
+    <van-card>
+      <view slot="footer">
+        <view class="row line1">
+          <text class="alarm-title">102号窑炉温度过低</text>
+          <view class="status-tag" style="background:rgb(235, 67, 67) ;">未调整</view>
+        </view>
+        <view class="row line2">
+          <view class="half left-align">
+            <text>警报温度：</text>
+            <text style="color: rgb(233, 41, 41);">850度</text>
+          </view>
+          <view class="half left-align">
+            <text>最低温度：864度</text>
+          </view>
+        </view>
+        <view class="row line3">
+          <text>警报开始时间：2025-2-25 16:50</text>
+        </view>
+        <view class="row line4">
+          <text>警报结束时间：2025-2-25 16:55</text>
+        </view>
+      </view>
+    </van-card>
+    <van-card>
+      <view slot="footer">
+        <view class="row line1">
+          <text class="alarm-title">101号窑炉温度过低</text>
+          <view class="status-tag">已调整</view>
+        </view>
+        <view class="row line2">
+          <view class="half left-align">
+            <text>警报温度：</text>
+            <text style="color: rgb(233, 41, 41);">850度</text>
+          </view>
+          <view class="half left-align">
+            <text>最低温度：860度</text>
+          </view>
+        </view>
+        <view class="row line3">
+          <text>警报开始时间：2025-2-24 13:20</text>
+        </view>
+        <view class="row line4">
+          <text>警报结束时间：2025-2-24 13:23</text>
+        </view>
+      </view>
+    </van-card>
+
+
+  </view>
+</view>

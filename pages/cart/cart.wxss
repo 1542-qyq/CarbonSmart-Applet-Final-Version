@@ -1,0 +1,59 @@
+/* pages/cart/cart.wxss */
+.list {
+  margin: 5px;
+}
+
+.van-swipe-cell-right {
+  height: 100%;
+  width: 60px;
+  background-color: #f00;
+  text-align: center;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  padding-top: 50px;
+}
+
+/* 购物车容器 */
+.cart-container {
+  position: relative;
+  height: 100vh;
+}
+
+/* 购物车列表容器 */
+.cart-list {
+  padding-bottom: 120rpx; /* 为“去结算”按钮预留空间 */
+}
+
+/* “去结算”按钮样式 */
+.settlement-button {
+  position: fixed;
+  bottom: 80rpx;
+  right: 30rpx;
+  width: 244rpx;
+  height: 77rpx;
+  line-height: 75rpx;
+  text-align: center;
+  background-color: #5593ce;
+  color: #FFFFFF;
+  border-radius: 30rpx;
+  font-size: 32rpx;
+  z-index: 100;
+  box-shadow: 0 2rpx 4rpx rgba(0, 0, 0, 0.2);
+}
+
+.quantity-control {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+}
+
+/* 设置每个卡片容器的高度为 25vh */
+.van-swipe-cell {
+  height: 18vh;
+}
+
+/* 让卡片填满父容器 */
+.van-card {
+  height: 18vh;
+}

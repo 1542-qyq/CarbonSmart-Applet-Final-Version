@@ -1,0 +1,17 @@
+<view class="cart-container">
+  <!-- 购物车列表 -->
+  <view class="cart-list">
+    <van-swipe-cell  right-width="{{ 65 }}" wx:for="{{ cartData }}" wx:key="index">
+      <van-card  price="{{ item.price }}" desc="{{ item.description }}" title="{{ item.title }}" thumb="{{ item.image }}" />
+      <view data-id="{{ item.id }}" bindtap="delCartHandle" slot="right" class="van-swipe-cell-right">删除</view>
+      <view class="quantity-control">
+        <van-stepper value="{{ item.quantity }}" bind:change="onQuantityChange" data-id="{{ item.id }}" />
+      </view>
+    </van-swipe-cell>
+  </view>
+
+  <!-- 固定定位的“去结算”按钮 -->
+  <view class="settlement-button" bindtap="goToSettlement">
+    去结算
+  </view>
+</view>

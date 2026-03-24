@@ -1,0 +1,19 @@
+<view class="list">
+  <view 
+    class="item" 
+    wx:for="{{goodsList}}" 
+    wx:key="id" 
+    bindtap="handleItemTap" 
+    data-id="{{item.id}}"
+  >
+    <view class="goods_img">
+      <image src="{{item.image}}" mode="widthFix"/>
+    </view>
+    <view class="goods_info">
+      <text class="goods_name">{{item.name}}</text>
+      <view class="goods_price">
+        ￥<text>{{item.price}}</text>.00
+      </view>
+    </view>
+  </view>
+</view>

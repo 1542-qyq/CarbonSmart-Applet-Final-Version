@@ -1,0 +1,78 @@
+<view class="container">
+  <scroll-view id="main-content" scroll-y="{{true}}" scroll-top="{{scrollTop}}">
+    <view>
+      <view style="position: relative;">
+        <!-- 一条聊天记录  -->
+        <view id="msglistview" class="chat-body">
+          <!-- 聊天记录 -->
+          <view>
+            <!-- 自己发的消息 -->
+            <block wx:for="{{msgList}}">
+              <view class="item self" wx:if="{{item.mine}}">
+                <!-- 文字内容 -->
+                <view style="display:flex;flex-direction: column;">
+                  <view class="content right-time">{{item.date +" "+item.name}}</view>
+                  <view>
+                    <view class="content right">
+                      <rich-text mode="tag" style="text-align:left" nodes="{{_this.imgTag2richTag(item.text.text)}}" user-select data-html="{{item.text.text}}" bind:tap="onClick_RichCard"></rich-text>
+                    </view>
+                  </view>
+                </view>
+                <!-- 头像 -->
+                <view class="avatar">
+                  <van-image width="78rpx" height="78rpx" fit="fill" src="{{item.img}}" />
+                </view>
+              </view>
+              <!-- 客服发的消息 -->
+              <view class="item kf" wx:else>
+                <!-- 头像 -->
+                <view class="avatar">
+                  <van-image width="78rpx" height="78rpx" fit="fill" src="{{item.img}}" />
+                </view>
+                <!-- 文字内容 -->
+                <view style="display:flex;flex-direction: column;">
+                  <view class="content left-time">{{(item.date)+" "+item.name}}</view>
+                  <view>
+                    <view class="content left">
+                      <rich-text mode="tag" style="text-align:left" nodes="{{_this.imgTag2richTag(item.text.text)}}" user-select data-html="{{item.text.text}}" bind:tap="onClick_RichCard"></rich-text>
+                    </view>
+                  </view>
+                </view>
+              </view>
+            </block>
+          </view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+  <footer id="bottom-footer">
+    <view style="width:100%;">
+      <view>
+        <van-cell-group>
+          <van-field model:value="{{ message }}" type="textarea" placeholder="请描述遇到的问题" autosize border="{{ false }}">
+            <view slot="left-icon" style="font-size: 2.0em;margin-right: 10px;">
+              <image src="{{'/image/语音.png'}}" style="width: 1em; height: 1em;" />
+            </view>
+
+            <view slot="button" style="display:flex; width: 80px;justify-content: space-between;">
+              <van-icon name="smile-o" size="2.2em" color="black"  disable-default-padding="{{false}}" />
+              <van-icon name="add-o" size="2.2em" color="black"  disable-default-padding="{{false}}" />
+            </view>
+          </van-field>
+        </van-cell-group>
+      </view>
+    </view>
+  </footer>
+</view>
+
+<wxs module="_this">
+  function imgTag2richTag(tag) {
+    var mycontent = tag;
+    var reg = getRegExp("<img", "g");
+    mycontent = mycontent.replace(reg, '<img style="width:auto;height:10em"');
+    var reg = getRegExp("<image", "g");
+    mycontent = mycontent.replace(reg, '<image style="width:auto;height:10em"');
+    return mycontent;
+  }
+  module.exports.imgTag2richTag = imgTag2richTag;
+</wxs>

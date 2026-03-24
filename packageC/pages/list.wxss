@@ -1,0 +1,30 @@
+/* packageC/pages/list.wxss */
+page{
+  background: #5593ce;
+}
+.head{
+  height: 90rpx;
+  font-size: 30rpx;
+  color: #333;
+  background-color: #5593ce;
+  padding-left: 30rpx;
+  font-weight: bold;
+  padding-bottom: 10rpx;
+  box-sizing: border-box;
+}
+.head-title{
+  position: relative;
+  height: 100%;
+}
+.head-title::after{
+  content: '';
+  width: 30rpx;
+  height: 30rpx;
+  position: absolute;
+  left: calc(7% - 15rpx);
+  bottom: 6rpx;
+  border-top: 6rpx solid #333333;
+  border-right: 6rpx solid #333333;
+  border-top-right-radius:  100%;
+  transform: rotate(-225deg);
+}

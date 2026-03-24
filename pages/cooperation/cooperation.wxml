@@ -1,0 +1,22 @@
+<view class="cooperation-container">
+  <view class="header">
+    <van-search 
+      value="{{ value }}" 
+      shape="round" 
+      placeholder="请输入商品" 
+      background="#5593ce"
+      use-action-slot>
+    <view slot="action" bind:tap="onClick" style="color:#fff;padding:0 30rpx">
+      搜索
+    </view>
+    </van-search>
+  </view>
+  <view class="nav">
+    <van-grid column-num="2">
+      <van-grid-item icon-color="#5593ce" icon="shop-collect" text="项目甲方" bindtap='goTocompany'/>
+      <van-grid-item icon-color="#5593ce" icon="manager" text="商家" />
+      <van-grid-item icon-color="#5593ce" icon="bag" text="采购要求" />
+      <van-grid-item icon-color="#5593ce" icon="sort" text="资源互换" />
+    </van-grid>
+  </view>
+</view>

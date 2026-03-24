@@ -1,0 +1,166 @@
+.wrap{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  /* background-color: beige; */
+}
+.container{
+  width: 100%;
+  top: rpx;
+  /* height: 100rpx; */
+  margin: auto;
+  /* background-color: aqua; */
+}
+/* 头部 */
+.headering{
+  background-color:#5593ce;
+  width: 100%;
+  height: 200px;
+  border-bottom-left-radius: 80%;
+  border-bottom-right-radius: 80%;
+  margin-top: -0rpx;
+}
+.header{
+  width: 100%;
+  height:350rpx;
+  margin-top: -370rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  /* background-color: purple; */
+}
+.role{
+  width: 800rpx;
+  height: 360rpx;
+  margin-top: 15rpx;
+  position: relative;
+  /* background-color: blue; */
+}
+.user{
+  margin-top: 20rpx;
+  border-radius: 30rpx;
+  background-color:transparent !important;
+  /* box-shadow:0 0 40rpx 10rpx rgba(0, 0, 0, 0.05); */
+}
+.user-text{
+  margin-top: 17rpx;
+  margin-left: 32rpx;
+  color: #ffffff;
+  font:35rpx "microsoft yahei";
+  position: absolute;
+}
+.user-icon{
+  right: 0px;
+  /* background-color: #ffffff; */
+}
+.role button{
+  width: 100rpx;
+  height: 100rpx;
+  position:absolute;
+  margin-left: 40rpx;
+  margin-top: 20rpx;
+}
+.role image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  margin-left: -50rpx;
+  margin-top: 0rpx;
+}
+.titletext{
+  position: absolute;
+  width: 200rpx;
+  height: 80rpx;
+  margin-top: 50rpx;
+  left: 200rpx;
+  size:30px;
+  /* background-color: blue; */
+}
+.part1{
+  width: 80%;
+  height: 150rpx;
+  background-color:#ffffff;
+  border-radius: 50rpx;
+  margin-top: 24rpx;
+  margin-left: 78rpx;
+  /* background-color: blue; */
+}
+.van-grid{
+  border-radius: 50rpx;
+}
+.part2{
+  width: 95%;
+  height:450rpx;
+  background-color:#ffffff;
+  margin-top: 5rpx;
+  margin-left: 20rpx;
+  display: flex;
+  flex-direction: column;
+  border-radius: 50rpx;
+}
+
+/* info */
+.info{
+  width: 85%;
+  height:390rpx;
+  background-color:#ffffff;
+  margin-top: 50rpx;
+  margin-left: 65rpx;
+  display: flex;
+  flex-direction: column;
+  border-radius: 60rpx;
+}
+.info-text{
+  margin-top: 15rpx;
+  margin-left: 30rpx;
+  font: 30rpx "microsoft yahei";
+  font-weight:bolder;
+}
+.van{
+  margin-top: 20rpx;
+}
+.info-item{
+  width: 85%;
+  height: 85rpx;
+  display: flex;
+  align-items: center;
+  padding-top: 5rpx;
+  justify-content: space-between;
+  margin: -10rpx auto;
+  /* margin-top: 0rpx; */
+  background-color:transparent ;
+}
+.info-item button{
+  width: 100rpx;
+  height: 65rpx;
+  display: block;
+  font-size: 2vh;
+  border-radius: 55rpx;
+  margin-top: 40rpx;
+  left: 3rpx;
+  background-color:transparent;
+  border:1px solid #5593ce ;
+}
+.icon{
+  width: 100rpx;
+  height: 70rpx;
+  margin-top: 40rpx;
+  right: 90rpx;
+  position:absolute;
+  display: flex;
+}
+
+.text{
+  flex: 1;
+  padding-left: 14rpx;
+  padding-top: 0rpx;
+  color: #5593ce;
+}
+
+.icon image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

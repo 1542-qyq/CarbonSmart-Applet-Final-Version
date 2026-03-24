@@ -1,0 +1,81 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/cooperation/cooperation",
+    "pages/cart/cart",
+    "pages/user/user",
+    "pages/details/details"
+  ],
+  "subpackages": [
+    {
+      "root": "packageA",
+      "pages": [
+        "pages/authentication",
+        "pages/we",
+        "pages/help",
+        "pages/quit"
+      ]
+    },
+    {
+      "root": "packageB",
+      "name": "pack2",
+      "pages": [
+        "pages/classify",
+        "pages/service",
+        "pages/company",
+        "pages/register",
+        "pages/AR"
+      ]
+    },
+    {
+      "root": "packageC",
+      "name": "pack3",
+      "pages": [
+        "pages/order",
+        "pages/kf",
+        "pages/list"
+      ]
+    }
+  ],
+  "usingComponents": {
+    "van-toast": "@vant/weapp/toast/index"
+  },
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "智碳优",
+    "navigationBarBackgroundColor": "#ffffff"
+  },
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#5593ce",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "./image/home.png",
+        "selectedIconPath": "./image/home-active.png"
+      },
+      {
+        "pagePath": "pages/cooperation/cooperation",
+        "text": "商务合作",
+        "iconPath": "./image/cooperation.png",
+        "selectedIconPath": "./image/cooperation-active.png"
+      },
+      {
+        "pagePath": "pages/cart/cart",
+        "text": "购物车",
+        "iconPath": "./image/cart.png",
+        "selectedIconPath": "./image/cart-active.png"
+      },
+      {
+        "pagePath": "pages/user/user",
+        "text": "我的",
+        "iconPath": "./image/my.png",
+        "selectedIconPath": "./image/my-active.png"
+      }
+    ]
+  },
+  "lazyCodeLoading": "requiredComponents"
+}

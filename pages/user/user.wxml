@@ -1,0 +1,72 @@
+<view class="wrap">
+  <view class="container">
+    <view class="headering"></view>
+    <view class="header">
+      <view class="role">
+          <van-cell-group inset>
+          <van-cell size="large" url="../../packageB/pages/register" custom-class="user" >
+          <van-icon custom-class="user-icon" name="smile-o" size="45px" color="#ffffff" slot="icon"  />
+          <view class="user-text">点击登陆</view>
+          </van-cell> 
+          </van-cell-group>
+        <!-- </view> -->
+        <view class="part1">
+        <van-grid column-num="3" gutter="0px" border="{{ false }}">
+          <van-grid-item icon="star-o" text="收藏夹" icon-color="#5593ce" />
+          <van-grid-item icon="shop-o" text="积分商城" icon-color="#5593ce" />
+          <van-grid-item icon="upgrade" text="足迹" icon-color="#5593ce" />
+        </van-grid>
+    </view>
+      </view>
+    </view>
+    <view class="part2">
+      <text class="info-text">服务功能</text>
+      <van-grid gutter="0px" border="{{ false }}" class="van">
+        <van-grid-item icon="balance-pay" text="待付款" icon-color="#5593ce" bindtap="goToorder" data-tab="1"/>
+        <van-grid-item icon="pending-payment" text="待出库" icon-color="#5593ce" bindtap="goToorder" data-tab="2"/>
+        <van-grid-item icon="logistics" text="待收货" icon-color="#5593ce" bindtap="goToorder" data-tab="3"/>
+        <van-grid-item icon="after-sale" text="退款/售后" icon-color="#5593ce" />
+        <van-grid-item icon="wap-home-o" text="我的地址" icon-color="#5593ce" />
+        <van-grid-item icon="bill-o" text="我的订单" icon-color="#5593ce" bindtap='goToorder' data-tab="0"/>
+        <van-grid-item icon="notes-o" text="我的资料" icon-color="#5593ce" bindtap='goTolist'/>
+        <van-grid-item icon="contact-o" text="客服" icon-color="#5593ce" bindtap='goTokf'/>
+      </van-grid>
+    </view>
+    <view class="info">
+      <text class="info-text">更多帮助</text>
+      <view class="info-item">
+        <button bindtap='goTowe' class="text">
+          关于我们
+        </button>
+        <view class="icon">
+          <van-icon name="arrow" color="#5593ce" size="30px" />
+        </view>
+      </view>
+      <view class="info-item">
+        <button bindtap='goTohelp' class="text">
+          帮助中心
+        </button>
+        <view class="icon">
+          <van-icon name="arrow" color="#5593ce" size="30px" />
+        </view>
+      </view>
+      <view class="info-item">
+        <button bindtap='goToauthentication' class="text">
+          认证中心
+        </button>
+        <view class="icon">
+          <van-icon name="arrow" color="#5593ce" size="30px" />
+        </view>
+      </view>
+      <view bindtap='goToquit' class="info-item">
+        <button class="text">
+         退出登陆
+        </button>
+        <view class="icon">
+          <van-icon name="arrow" color="#5593ce" size="30px"/>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
+

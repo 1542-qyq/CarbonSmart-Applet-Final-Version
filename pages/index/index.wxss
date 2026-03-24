@@ -1,0 +1,196 @@
+.advertis {
+  display: flex;
+  height: 200rpx;
+  position: relative;
+  margin-top: 20rpx;
+  margin-bottom: 10rpx;
+  border-radius: 18rpx;  
+  overflow: hidden;   
+}
+
+.advertis .item {
+  background-color: white;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 15rpx;
+  padding-left: 30rpx;
+}
+
+/* 竖线实现方案 */
+.advertis::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  height: 80%;
+  width: 1rpx;
+  background: #ddd;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.it {
+  flex: 1;
+  margin: 20rpx;
+}
+
+.image-row {
+  display: flex;
+  justify-content: space-around;
+}
+.img{
+  height: 130rpx;
+}
+.title{
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #656669;
+  /* color: #EE6666; */
+  /* width: 50rpx;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 9rpx;     */
+}
+
+.header {
+  background-color: #5593ce;
+  width: 100%;
+  height: 220px;
+  border-bottom-left-radius: 100%;
+  border-bottom-right-radius: 100%;
+}
+
+.cell {
+  background-color: transparent !important;
+}
+
+.van-search {
+  margin-left: 15rpx;
+}
+
+.nav {
+  margin-top: 10px;
+}
+
+.container {
+  width: 100%;
+  margin-top: 0rpx;
+  /* height: 100rpx; */
+  margin: auto;
+  /* background-color: aqua; */
+}
+
+.part1 {
+  width: 100%;
+  height: 230px;
+  /* background-color: papayawhip; */
+  /* margin-left: 10px; */
+  margin-top: 20rpx;
+  display: flex;
+  border-radius: 50rpx;
+}
+
+.advertising {
+  width: 180px;
+  height: 230px;
+  /* background-color: rgb(87, 143, 207,0.7); */
+  background-color: #5593ce;
+  border-radius: 50rpx;
+  margin-left: 30rpx;
+}
+
+.list {
+  width: 180px;
+  height: 230px;
+  background-color: #5593ce;
+  border-radius: 50rpx;
+  margin-left: 50rpx;
+}
+
+.part1-text {
+  font: 32rpx "microsoft yahei";
+  font-weight: bolder;
+  text-align: center;
+
+}
+
+.little {
+  width: 180px;
+  height: 85px;
+  display: flex;
+  margin-top: 17rpx;
+  border-radius: 50rpx;
+  background-color: #96e1f8;
+}
+
+.lit {
+  width: 80px;
+  height: 80px;
+  border-radius: 50rpx;
+  margin-left: 12rpx;
+  margin-top: 5rpx;
+  /* background-color: #ffffff; */
+}
+
+.part2 {
+  width: 100%;
+  height: 100px;
+  /* background-color: papayawhip; */
+  /* margin-left: 10px; */
+  margin-top: 20rpx;
+  display: flex;
+  border-radius: 50rpx;
+}
+
+.most {
+  width: 180px;
+  height: 100px;
+  background-color: #5593ce;
+  border-radius: 50rpx;
+  margin-left: 30rpx;
+}
+
+.company {
+  width: 180px;
+  height: 100px;
+  background-color: #5593ce;
+  border-radius: 50rpx;
+  margin-left: 50rpx;
+}
+
+.little2 {
+  width: 160px;
+  height: 55px;
+  display: flex;
+  margin-top: 13rpx;
+  margin-left: 20rpx;
+  border-radius: 50rpx;
+  background-color: #96e1f8;
+}
+
+.lit image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50rpx;
+}
+
+.little2 image {
+  width: 160px;
+  height: 70px;
+  border-radius: 50rpx;
+}
+
+.advertising image {
+  width: 130px;
+  margin-top: 65rpx;
+  margin-left: 50rpx;
+  border-radius: 50rpx;
+}
+
+.most image {
+  width: 130px;
+  margin-top: 8rpx;
+  margin-left: 50rpx;
+  border-radius: 50rpx;
+}

@@ -1,0 +1,21 @@
+<view class="swiper">
+  <swiper 
+  class="myswiper"
+  indicator-dots="{{ indicatorDots }}"
+  autoplay="{{ autoplay }}"
+  interval="{{ interval }}"
+  duration="{{ duration }}"
+  indicator-color="#fff"
+  indicator-active-color="#7ab8cc"
+  >
+    <swiper-item>
+        <image mode="widthFix" src="/image/swiper1.jpg"/>
+    </swiper-item>
+    <swiper-item>
+        <image mode="widthFix" src="/image/swiper2.jpg"/>
+    </swiper-item>
+    <swiper-item>
+        <image mode="widthFix" src="/image/swiper3.jpg"/>
+    </swiper-item>
+  </swiper>
+</view>
