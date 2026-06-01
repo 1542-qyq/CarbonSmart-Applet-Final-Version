@@ -1,10 +1,5 @@
-project.config.json  配置文件
-app.js  小程序打开时第一个要执行的代码
-app.json  应用配置，在page里设置应用有哪些页面，windows可以设置窗口的样式
-app.wxss  文件就是css，全局css
-sitemap.json  设置搜索引擎要录取哪些页面
-packageA  user的更多帮助界面
-packageB  user的登录、注册、子界面和cooperation的项目甲方子页面、index左上角的分类
-packageC  user的客服、订单、报表子页面
-
-加主页面在pages加，主页面的子页面在packageX加
+智碳优是一款面向工业窑炉企业的微信小程序，集成设备采购、数字化监测、AR质检等核心功能，致力于为陶瓷、建材、化工等行业提供一站式的窑炉智能服务解决方案。
+- 框架 ：微信原生小程序
+- UI组件 ：Vant Weapp (@vant/weapp ^1.11.6)
+- 图表库 ：ECharts for 微信小程序
+- 架构 ：分包加载优化（packageA/B/C）
